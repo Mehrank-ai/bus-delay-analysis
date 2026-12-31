@@ -1,0 +1,20 @@
+# data files are large and can be downloaded again
+data/raw/
+data/processed/
+data/youtube/
+powerbi/data/incidents.csv
+**/.pbi/
+# never commit keys
+*key*.json
+*credential*.json
+*service-account*.json
+.env
+# working files
+__pycache__/
+.ipynb_checkpoints/
+bda/
+metastore_db/
+spark-warehouse/
+derby.log
+*.log
+metrics.json
